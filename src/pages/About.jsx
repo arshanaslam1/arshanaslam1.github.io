@@ -45,7 +45,7 @@ const skillGroups = [
       { name: "LangChain",         isNew: false },
       { name: "LangGraph",         isNew: true  },
       { name: "RAG Systems",       isNew: false },
-      { name: "LangSmith",         isNew: true  },
+      { name: "LangSmith", "Langfuse",         isNew: true  },
       { name: "CrewAI",            isNew: true  },
       { name: "Vector DBs",        isNew: true  },
       { name: "Pinecone",          isNew: true  },

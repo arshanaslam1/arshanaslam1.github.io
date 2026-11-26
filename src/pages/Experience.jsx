@@ -13,7 +13,7 @@ const jobs = [
     location: "New York, USA · Remote (full-time)",
     badge: "Full Stack Software Engineer",
     stack: [
-      "Python", "Django", "DRF", "FastAPI", "LangChain", "LangGraph", "MCP",
+      "Python", "Django", "DRF", "FastAPI", "LangChain", "LangGraph", "Langfuse", "MCP",
       "OpenAI / Claude APIs", "React.js", "Next.js", "Redis", "Celery",
       "PostgreSQL", "AWS", "GCP", "Terraform",
     ],
@@ -22,8 +22,8 @@ const jobs = [
       {
         name: "AI Coach — standalone AI coaching product",
         description:
-          "Shipped AI Coach, a standalone AI coaching product (separate from Musey). At its core is a tool-using LLM agent (LangGraph, OpenAI/Claude APIs) that gives each user personalised guidance based on their goals, progress and activity.",
-        tags: ["LLM Agents", "LangGraph", "Tool Use", "OpenAI", "Claude", "Python"],
+          "Shipped AI Coach, a standalone AI coaching product (separate from Musey). At its core is a tool-using LLM agent (LangGraph, OpenAI/Claude APIs) that gives each user personalised guidance based on their goals, progress and activity. Traced and monitored with Langfuse.",
+        tags: ["LLM Agents", "LangGraph", "Langfuse", "Tool Use", "OpenAI", "Claude", "Python"],
         dotColor: "green",
       },
       {

@@ -15,7 +15,7 @@ Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the inte
 
 ## Core Skills
 
-**AI & LLM Engineering:** LangChain, LangGraph, RAG Systems, LangSmith, CrewAI, Vector Databases, Pinecone, Qdrant, OpenAI API, Claude API, Prompt Engineering, MCP Servers
+**AI & LLM Engineering:** LangChain, LangGraph, RAG Systems, LangSmith, Langfuse, CrewAI, Vector Databases, Pinecone, Qdrant, OpenAI API, Claude API, Prompt Engineering, MCP Servers
 
 **Backend Engineering:** Python, Django, Django REST Framework, FastAPI, Celery, Redis, WebSockets, REST APIs, GraphQL
 
@@ -34,7 +34,7 @@ Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the inte
 
 Builds AI products and streaming platforms for a US startup:
 
-- **AI Coach**: standalone AI coaching product (separate from Musey) built on a tool-using LLM agent (LangGraph, OpenAI/Claude APIs)
+- **AI Coach**: standalone AI coaching product (separate from Musey) built on a tool-using LLM agent (LangGraph, OpenAI/Claude APIs), observed with Langfuse
 - **Musey AI Tour**: adaptive, AI-guided onboarding that adjusts to each user's behaviour and progress
 - **Musey MCP Server**: Model Context Protocol server exposing Musey data and actions as tools for AI assistants and agents
 - **Recommendation engines**: collaborative filtering for film suggestions and personalised Musey feeds
