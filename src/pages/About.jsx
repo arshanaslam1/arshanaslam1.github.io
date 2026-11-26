@@ -26,7 +26,7 @@ const highlightCards = [
     icon: "🏥",
     title: "Compliance Experience",
     description:
-      "Shipped HIPAA & FERPA-compliant healthcare systems with audit logging, encryption, and access control.",
+      "Built Django services to HIPAA & FERPA requirements: audit logging, encryption and role-based access control.",
   },
   {
     icon: "☁️",
@@ -47,7 +47,6 @@ const skillGroups = [
       { name: "RAG Systems",       isNew: false },
       { name: "LangSmith",         isNew: true  },
       { name: "Langfuse",          isNew: true  },
-      { name: "CrewAI",            isNew: true  },
       { name: "Vector DBs",        isNew: true  },
       { name: "Pinecone",          isNew: true  },
       { name: "Qdrant",            isNew: true  },
@@ -71,20 +70,6 @@ const skillGroups = [
       { name: "WebSockets",              isNew: false },
       { name: "REST APIs",               isNew: false },
       { name: "GraphQL",                 isNew: false },
-    ],
-  },
-  {
-    icon: "🔊",
-    title: "Voice & Multimodal AI",
-    badge: "NEW",
-    skills: [
-      { name: "Whisper (STT)",   isNew: true },
-      { name: "Deepgram",        isNew: true },
-      { name: "ElevenLabs (TTS)",isNew: true },
-      { name: "Voice Agents",    isNew: true },
-      { name: "Real-time AI",    isNew: true },
-      { name: "n8n Automation",  isNew: true },
-      { name: "AI Workflows",    isNew: true },
     ],
   },
   {
@@ -113,7 +98,7 @@ const skillGroups = [
       { name: "CI/CD",            isNew: false },
       { name: "GitHub Actions",   isNew: false },
       { name: "Microservices",    isNew: false },
-      { name: "HIPAA Compliance", isNew: false },
+      { name: "HIPAA-ready design", isNew: false },
     ],
   },
   {
@@ -141,7 +126,7 @@ const contactLinks = [
 
 const aboutParas = [
   "I'm an AI engineer based in Lahore, Pakistan with 4+ years of experience building production Python systems and AI products. Since 2023 I've worked full-time and fully remote for DigiPops.TV, a New York startup, where I build LLM agents, an MCP server and recommendation engines for Musey and an OTT film-festival platform. Before that I was a software engineer at Ignicube.",
-  "My speciality sits at the intersection where AI meets production software — I don't just prototype, I build systems that handle real load, real data, and real business requirements. From RAG pipelines to multi-agent orchestration to HIPAA-compliant healthcare apps.",
+  "My speciality sits at the intersection where AI meets production software — I don't just prototype, I build systems that handle real load, real data, and real business requirements. From tool-calling agents and MCP servers to recommendation engines and healthcare software built to HIPAA requirements.",
   "I own AI features end to end: the backend, the AI layer and the frontend. I'm open to full-time AI engineering roles, either remote or with relocation to Germany or elsewhere in the EU (I'm EU Blue Card eligible).",
 ];
 
@@ -211,7 +196,7 @@ export default function About() {
             <div className="hero-stats hero-anim" style={{ animationDelay: "0.5s" }}>
               {[
                 { num: "4+",   label: "years experience" },
-                { num: "90%",  label: "test coverage"    },
+                { num: "3",    label: "products shipped" },
                 { num: "2023", label: "remote with a US team" },
               ].map((s) => (
                 <div key={s.label} className="hero-stat">
@@ -290,7 +275,7 @@ export default function About() {
           <div className="contact-left">
             <div className="section-label reveal">— Contact</div>
             <h2 className="section-title reveal">
-              Let's build something{" "}
+              Hiring an AI engineer?{" "}
               <em
                 style={{
                   fontFamily: "'Instrument Serif', serif",
@@ -298,12 +283,12 @@ export default function About() {
                   color: "var(--accent)",
                 }}
               >
-                intelligent.
+                Let's talk.
               </em>
             </h2>
             <p className="section-sub reveal">
               Open to full-time AI engineering roles, remote or with relocation
-              to the EU. I also take on a few freelance AI projects.
+              to Germany / the EU (EU Blue Card eligible).
             </p>
             <a
               href="mailto:hello@arshanaslam.me"

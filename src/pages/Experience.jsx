@@ -30,7 +30,7 @@ const jobs = [
         name: "Musey — Adaptive AI Tour",
         description:
           "Designed and built AI Tour, an AI-guided onboarding experience that uses adaptive learning to change its steps and content based on each user's behaviour and progress.",
-        tags: ["Adaptive Learning", "LLM", "Personalisation", "React", "Django"],
+        tags: ["Adaptive Learning", "Personalisation", "React", "Django"],
         dotColor: "green",
       },
       {
@@ -68,14 +68,14 @@ const jobs = [
     title: "AI-Powered Apps & Compliant Platforms",
     projects: [
       {
-        name: "AI Assistant Platform for Enterprise Operations",
+        name: "Internal AI Assistant for Operations",
         description:
           "Built an internal AI assistant platform that answers questions over business documents using vector search, with summarisation and task-routing pipelines for operations teams.",
-        tags: ["Vector Search", "RAG", "Python", "Django"],
+        tags: ["Semantic Search", "Python", "Django"],
         dotColor: "green",
       },
       {
-        name: "HIPAA & FERPA-Compliant Healthcare Web App",
+        name: "Healthcare Web App (HIPAA & FERPA requirements)",
         description:
           "Built a secure patient engagement system with audit logging, granular access control and encrypted data flows to meet HIPAA and FERPA requirements. React/Next.js frontend on Django microservices.",
         tags: ["Django", "React", "HIPAA", "FERPA", "Microservices", "Audit Logging"],
@@ -99,7 +99,7 @@ export default function Experience() {
     <>
       <SEO
         title="Experience"
-        description="Arshan Aslam's work history — LLM agents, an MCP server and adaptive AI onboarding for Musey, recommendation engines and an OTT streaming platform at DigiPops.TV, and HIPAA-compliant software at Ignicube."
+        description="Arshan Aslam's work history — LLM agents, an MCP server and adaptive AI onboarding for Musey, recommendation engines and an OTT streaming platform at DigiPops.TV, and healthcare software built to HIPAA requirements at Ignicube."
         path="/experience"
       />
       <Nav />

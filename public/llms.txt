@@ -4,7 +4,7 @@
 
 ## About
 
-Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the intersection of artificial intelligence and production software. He builds RAG pipelines, multi-agent systems, HIPAA-compliant backends, and scalable cloud-native applications. Working full-time and remotely for DigiPops.TV (New York) since January 2023.
+Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the intersection of artificial intelligence and production software. He builds LLM agents, MCP servers, RAG and recommendation engines, healthcare software built to HIPAA requirements, and scalable cloud-native applications. Working full-time and remotely for DigiPops.TV (New York) since January 2023.
 
 - Email: hello@arshanaslam.me
 - Website: https://arshanaslam.me
@@ -15,11 +15,9 @@ Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the inte
 
 ## Core Skills
 
-**AI & LLM Engineering:** LangChain, LangGraph, RAG Systems, LangSmith, Langfuse, CrewAI, Vector Databases, Pinecone, Qdrant, OpenAI API, Claude API, Prompt Engineering, MCP Servers
+**AI & LLM Engineering:** LangChain, LangGraph, RAG Systems, LangSmith, Langfuse, Vector Databases, Pinecone, Qdrant, OpenAI API, Claude API, Prompt Engineering, MCP Servers
 
 **Backend Engineering:** Python, Django, Django REST Framework, FastAPI, Celery, Redis, WebSockets, REST APIs, GraphQL
-
-**Voice & Multimodal AI:** Whisper (STT), Deepgram, ElevenLabs (TTS), Voice Agents, Real-time AI, n8n Automation
 
 **Frontend Development:** React.js, Next.js, TypeScript, Redux, SSR/SSG, Storybook, Tailwind CSS
 
@@ -46,7 +44,7 @@ Stack: Python, Django, DRF, FastAPI, LangChain, LangGraph, MCP, React.js, Next.j
 *Lahore, Pakistan*
 
 - **AI assistant platform**: semantic search and Q&A over business documents, summarisation and task routing
-- **HIPAA & FERPA healthcare app**: Django microservices with audit logging, access control, encrypted data flows
+- **Healthcare app (HIPAA & FERPA requirements)**: Django microservices with audit logging, access control, encrypted data flows
 - **Sapphire & enterprise e-commerce**: real-estate search and map filtering; caching and page-speed work
 
 ## Education
@@ -65,14 +63,6 @@ Stack: Python, Django, DRF, FastAPI, LangChain, LangGraph, MCP, React.js, Next.j
 - Advance Your Skills as a Django Developer — LinkedIn (2022)
 - Explore React.js Development — LinkedIn (2022)
 - Improve Your React Skills — LinkedIn (2022)
-
-## Services
-
-Available for freelance engagements:
-
-1. **AI Integration Sprint** ($1,500–$3,000): Proof-of-concept AI feature in 2 weeks — RAG chatbot, document Q&A, intelligent search
-2. **Full AI Feature Build** ($4,000–$10,000): Production-grade multi-agent workflow, voice assistant, or full AI integration in 4–6 weeks
-3. **Ongoing AI Retainer** ($2,500/month): Monthly AI engineering support — features, model updates, monitoring, evaluation
 
 ## Pages
 

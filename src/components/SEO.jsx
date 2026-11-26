@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet";
 
 const SITE_URL  = "https://arshanaslam.me";
 const OG_IMAGE  = `${SITE_URL}/og_image.png`;
-const TWITTER   = "@arshanaslam";
+const TWITTER   = "@arshanaslam1";
 
 export default function SEO({ title, description, path = "" }) {
   const fullTitle = title
@@ -51,7 +51,7 @@ export default function SEO({ title, description, path = "" }) {
           "name": "Arshan Aslam",
           "url": "${SITE_URL}",
           "image": "${OG_IMAGE}",
-          "jobTitle": "AI Engineer & Full-Stack Developer",
+          "jobTitle": "AI Engineer",
           "description": "${fullDesc}",
           "address": {
             "@type": "PostalAddress",
@@ -62,12 +62,18 @@ export default function SEO({ title, description, path = "" }) {
           "sameAs": [
             "https://github.com/arshanaslam1",
             "https://linkedin.com/in/arshanaslam1",
-            "https://blog.arshanaslam.me"
+            "https://blog.arshanaslam.me",
+            "https://x.com/arshanaslam1"
           ],
           "knowsAbout": [
             "Artificial Intelligence",
             "Machine Learning",
             "RAG Systems",
+            "LLM Agents",
+            "LangGraph",
+            "Model Context Protocol",
+            "Langfuse",
+            "FastAPI",
             "LangChain",
             "Django",
             "React",

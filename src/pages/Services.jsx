@@ -9,43 +9,43 @@ import "./Services.css";
 const services = [
   {
     number: "01",
-    title: "AI Integration Sprint",
-    price: "$1,500 – $3,000",
+    title: "Prototype → Production",
+    price: "AI features that ship",
     description:
-      "Proof-of-concept AI feature added to your existing product. RAG chatbot, document Q&A, intelligent search, or AI assistant — deployed in 2 weeks.",
+      "I take an AI idea from a working prototype to a production feature: agent or RAG design, the API and data layer underneath, and the UI on top.",
     features: [
-      "Working RAG or chatbot system",
-      "Deployed to your cloud (AWS/GCP)",
-      "2 revision rounds",
-      "Basic evaluation harness",
+      "LangGraph agents & tool calling",
+      "RAG and semantic search",
+      "Django / FastAPI services",
+      "React / Next.js frontends",
     ],
     featured: false,
   },
   {
-    number: "02 · Most popular",
-    title: "Full AI Feature Build",
-    price: "$4,000 – $10,000",
+    number: "02",
+    title: "Observable, Tested AI",
+    price: "Quality built in",
     description:
-      "Production-grade AI feature: multi-agent workflow, voice assistant, or complete AI integration across backend + API + frontend. 4–6 weeks.",
+      "LLM features are traced and monitored from day one, and the services around them are tested and reviewed like any other production code.",
     features: [
-      "Full stack: backend + AI + UI",
-      "LangSmith monitoring + eval",
-      "API documentation + handover",
-      "HIPAA-ready if needed",
+      "Langfuse tracing & monitoring",
+      "90%+ test coverage on owned services",
+      "Code review & mentoring",
+      "HIPAA-ready design when needed",
     ],
     featured: true,
   },
   {
     number: "03",
-    title: "Ongoing AI Retainer",
-    price: "$2,500 / month",
+    title: "Platform & Infrastructure",
+    price: "Built to scale",
     description:
-      "Monthly AI engineering support: new features, model updates, prompt tuning, evaluation, and monitoring. For teams that want consistent AI velocity.",
+      "Background pipelines, real-time features and cloud deployments that keep AI products fast and reliable.",
     features: [
-      "Monthly feature development",
-      "Monitoring & evaluation",
-      "Model upgrade management",
-      "Weekly check-ins",
+      "Celery / Redis pipelines",
+      "WebSockets & real-time feeds",
+      "AWS & GCP with Terraform",
+      "CI/CD with GitHub Actions",
     ],
     featured: false,
   },
@@ -65,19 +65,19 @@ export default function Services() {
   return (
     <>
       <SEO
-        title="Services — Freelance AI Engineering"
-        description="Hire Arshan Aslam for freelance AI engineering. RAG chatbots, multi-agent workflows, voice assistants, and full AI feature builds. Starting at $1,500."
+        title="How I Work"
+        description="How Arshan Aslam works as an AI engineer: shipping LLM agents and RAG features to production, with Langfuse tracing, tests and solid infrastructure."
         path="/services"
       />
       <Nav />
 
       <div className="svc-page">
         <section className="section-wrap">
-          <div className="section-label reveal">— Services</div>
-          <h2 className="section-title reveal">What I offer.</h2>
+          <div className="section-label reveal">— How I work</div>
+          <h2 className="section-title reveal">What I bring to a team.</h2>
           <p className="section-sub reveal">
-            Available for freelance projects, retainers, and consulting
-            engagements.
+            AI features from prototype to production, with tracing and
+            testing built in.
           </p>
 
           <div className="services-grid">
@@ -88,7 +88,7 @@ export default function Services() {
 
           <div className="svc-cta reveal">
             <p className="svc-cta-text">
-              Not sure which fits? Send me a message and we'll figure it out.
+              Hiring for an AI or backend role? I'd like to hear about it.
             </p>
             <a href="mailto:hello@arshanaslam.me" className="btn btn-primary">
               hello@arshanaslam.me →

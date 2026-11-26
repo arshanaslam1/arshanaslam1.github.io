@@ -6,66 +6,10 @@ import { useReveal } from "../hooks/useReveal";
 import "./Education.css";
 
 const certifications = [
-  {
-    icon: "☁️",
-    name: "DevOps, Cloud, and Agile Foundations",
-    issuer: "IBM",
-    year: "2024",
-  },
-  {
-    icon: "📊",
-    name: "Modern Big Data Analysis with SQL",
-    issuer: "Cloudera",
-    year: "2021",
-  },
-  {
-    icon: "⚛️",
-    name: "Django for Everybody",
-    issuer: "University of Michigan",
-    year: "2022",
-  },
-  {
-    icon: "🐍",
-    name: "Python for Everybody",
-    issuer: "University of Michigan",
-    year: "2021",
-  },
-  {
-    icon: "📈",
-    name: "Python Developer",
-    issuer: "DataCamp",
-    year: "2021",
-  },
-  {
-    icon: "🐍",
-    name: "Python",
-    issuer: "HackerRank",
-    year: "2021",
-  },
-  {
-    icon: "🏆",
-    name: "Python",
-    issuer: "Kaggle",
-    year: "2021",
-  },
-  {
-    icon: "💼",
-    name: "Advance Your Skills as a Django Developer",
-    issuer: "LinkedIn",
-    year: "2022",
-  },
-  {
-    icon: "⚛️",
-    name: "Explore React.js Development",
-    issuer: "LinkedIn",
-    year: "2022",
-  },
-  {
-    icon: "⚛️",
-    name: "Improve Your React Skills",
-    issuer: "LinkedIn",
-    year: "2022",
-  },
+  { icon: "☁️", name: "DevOps, Cloud, and Agile Foundations", issuer: "IBM", year: "2024" },
+  { icon: "📊", name: "Modern Big Data Analysis with SQL", issuer: "Cloudera", year: "2021" },
+  { icon: "⚛️", name: "Django for Everybody", issuer: "University of Michigan", year: "2022" },
+  { icon: "🐍", name: "Python for Everybody", issuer: "University of Michigan", year: "2021" },
 ];
 
 export default function Education() {
@@ -75,7 +19,7 @@ export default function Education() {
     <>
       <SEO
         title="Education"
-        description="Arshan Aslam's academic background and professional certifications — B.Sc. Computer Science, IBM, Cloudera, University of Michigan, DataCamp, and more."
+        description="Arshan Aslam's academic background and professional certifications — BS Computer Science (CGPA 3.29/4.00, taught in English), plus IBM, Cloudera and University of Michigan certifications."
         path="/education"
       />
       <Nav />
@@ -89,7 +33,7 @@ export default function Education() {
           <div className="degree-card reveal">
             <div className="degree-emoji"><span role="img" aria-label="graduation cap">🎓</span></div>
             <div className="degree-info">
-              <h3 className="degree-name">B.Sc. Computer Science</h3>
+              <h3 className="degree-name">BS Computer Science (4-year)</h3>
               <div className="degree-school">Virtual University of Pakistan</div>
               <div className="degree-period">2018 – 2022</div>
             </div>
