@@ -1,0 +1,51 @@
+.highlight-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: flex;
+  gap: 0;
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.2s ease;
+}
+.highlight-card:hover { border-color: var(--border-bright); }
+
+.highlight-card-accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent2);
+  border-radius: 0 2px 2px 0;
+}
+
+.highlight-card-body {
+  padding-left: 8px;
+}
+
+.highlight-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.highlight-icon {
+  font-size: 16px;
+}
+
+.highlight-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.highlight-desc {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--text2);
+  line-height: 1.6;
+}

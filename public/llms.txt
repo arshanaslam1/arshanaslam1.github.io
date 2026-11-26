@@ -1,0 +1,82 @@
+# Arshan Aslam — AI Engineer & Full-Stack Developer
+
+> AI engineer with 4+ years of experience building LLM agents, MCP servers, RAG and recommendation engines on production Python backends. Based in Lahore, Pakistan. Open to full-time remote roles and relocation to Germany/EU (EU Blue Card eligible).
+
+## About
+
+Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the intersection of artificial intelligence and production software. He builds RAG pipelines, multi-agent systems, HIPAA-compliant backends, and scalable cloud-native applications. Working full-time and remotely for DigiPops.TV (New York) since January 2023.
+
+- Email: hello@arshanaslam.me
+- Website: https://arshanaslam.me
+- Blog: https://blog.arshanaslam.me
+- GitHub: https://github.com/arshanaslam1
+- LinkedIn: https://linkedin.com/in/arshanaslam1
+- Location: Lahore, Pakistan
+
+## Core Skills
+
+**AI & LLM Engineering:** LangChain, LangGraph, RAG Systems, LangSmith, CrewAI, Vector Databases, Pinecone, Qdrant, OpenAI API, Claude API, Prompt Engineering, MCP Servers
+
+**Backend Engineering:** Python, Django, Django REST Framework, FastAPI, Celery, Redis, WebSockets, REST APIs, GraphQL
+
+**Voice & Multimodal AI:** Whisper (STT), Deepgram, ElevenLabs (TTS), Voice Agents, Real-time AI, n8n Automation
+
+**Frontend Development:** React.js, Next.js, TypeScript, Redux, SSR/SSG, Storybook, Tailwind CSS
+
+**Cloud & Infrastructure:** AWS, GCP, Docker, Terraform, CI/CD, GitHub Actions, Microservices, HIPAA Compliance
+
+**Databases:** PostgreSQL, MongoDB, pgvector, ChromaDB, Redis, Semantic Search
+
+## Work Experience
+
+### DigiPops.TV — Full Stack Software Engineer (Jan 2023 – Present)
+*New York, USA · Remote, full-time*
+
+Builds AI products and streaming platforms for a US startup:
+
+- **Musey AI Coach**: tool-using LLM agent (LangGraph, OpenAI/Claude APIs) giving creators personalised guidance
+- **Musey AI Tour**: adaptive, AI-guided onboarding that adjusts to each user's behaviour and progress
+- **Musey MCP Server**: Model Context Protocol server exposing Musey data and actions as tools for AI assistants and agents
+- **Recommendation engines**: collaborative filtering for film suggestions and personalised Musey feeds
+- **OTT Film Festival Platform**: Django REST Framework + PostgreSQL backend, Celery/Redis pipelines (thousands of jobs/day), Next.js SSR, 90%+ test coverage, AWS/GCP with Docker and Terraform
+
+Stack: Python, Django, DRF, FastAPI, LangChain, LangGraph, MCP, React.js, Next.js, Redis, Celery, PostgreSQL, AWS, GCP, Terraform
+
+### Ignicube — Software Engineer (Jun 2022 – Jan 2023)
+*Lahore, Pakistan*
+
+- **AI assistant platform**: semantic search and Q&A over business documents, summarisation and task routing
+- **HIPAA & FERPA healthcare app**: Django microservices with audit logging, access control, encrypted data flows
+- **Sapphire & enterprise e-commerce**: real-estate search and map filtering; caching and page-speed work
+
+## Education
+
+**B.Sc. Computer Science** — Virtual University of Pakistan (2018–2022)
+
+## Certifications
+
+- DevOps, Cloud, and Agile Foundations — IBM (2024)
+- Modern Big Data Analysis with SQL — Cloudera (2021)
+- Django for Everybody — University of Michigan (2022)
+- Python for Everybody — University of Michigan (2021)
+- Python Developer — DataCamp (2021)
+- Python — HackerRank (2021)
+- Python — Kaggle (2021)
+- Advance Your Skills as a Django Developer — LinkedIn (2022)
+- Explore React.js Development — LinkedIn (2022)
+- Improve Your React Skills — LinkedIn (2022)
+
+## Services
+
+Available for freelance engagements:
+
+1. **AI Integration Sprint** ($1,500–$3,000): Proof-of-concept AI feature in 2 weeks — RAG chatbot, document Q&A, intelligent search
+2. **Full AI Feature Build** ($4,000–$10,000): Production-grade multi-agent workflow, voice assistant, or full AI integration in 4–6 weeks
+3. **Ongoing AI Retainer** ($2,500/month): Monthly AI engineering support — features, model updates, monitoring, evaluation
+
+## Pages
+
+- [Home / About](https://arshanaslam.me/)
+- [Experience](https://arshanaslam.me/experience)
+- [Education](https://arshanaslam.me/education)
+- [Services](https://arshanaslam.me/services)
