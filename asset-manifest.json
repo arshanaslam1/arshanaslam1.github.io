@@ -1,31 +1,31 @@
 {
   "files": {
     "main.css": "/static/css/main.df5073f4.css",
-    "main.js": "/static/js/main.854cac70.js",
+    "main.js": "/static/js/main.aabd4d8a.js",
     "static/css/996.975535bf.chunk.css": "/static/css/996.975535bf.chunk.css",
     "static/js/996.17421643.chunk.js": "/static/js/996.17421643.chunk.js",
     "static/css/532.23f49886.chunk.css": "/static/css/532.23f49886.chunk.css",
     "static/js/532.78e6ba6d.chunk.js": "/static/js/532.78e6ba6d.chunk.js",
     "static/css/16.0b7bc29f.chunk.css": "/static/css/16.0b7bc29f.chunk.css",
-    "static/js/16.ac80ae3f.chunk.js": "/static/js/16.ac80ae3f.chunk.js",
+    "static/js/16.ecc6e7a1.chunk.js": "/static/js/16.ecc6e7a1.chunk.js",
     "static/css/929.c2f2b3e5.chunk.css": "/static/css/929.c2f2b3e5.chunk.css",
     "static/js/929.9cdd6326.chunk.js": "/static/js/929.9cdd6326.chunk.js",
     "static/js/384.60d5bec3.chunk.js": "/static/js/384.60d5bec3.chunk.js",
     "index.html": "/index.html",
     "main.df5073f4.css.map": "/static/css/main.df5073f4.css.map",
-    "main.854cac70.js.map": "/static/js/main.854cac70.js.map",
+    "main.aabd4d8a.js.map": "/static/js/main.aabd4d8a.js.map",
     "996.975535bf.chunk.css.map": "/static/css/996.975535bf.chunk.css.map",
     "996.17421643.chunk.js.map": "/static/js/996.17421643.chunk.js.map",
     "532.23f49886.chunk.css.map": "/static/css/532.23f49886.chunk.css.map",
     "532.78e6ba6d.chunk.js.map": "/static/js/532.78e6ba6d.chunk.js.map",
     "16.0b7bc29f.chunk.css.map": "/static/css/16.0b7bc29f.chunk.css.map",
-    "16.ac80ae3f.chunk.js.map": "/static/js/16.ac80ae3f.chunk.js.map",
+    "16.ecc6e7a1.chunk.js.map": "/static/js/16.ecc6e7a1.chunk.js.map",
     "929.c2f2b3e5.chunk.css.map": "/static/css/929.c2f2b3e5.chunk.css.map",
     "929.9cdd6326.chunk.js.map": "/static/js/929.9cdd6326.chunk.js.map",
     "384.60d5bec3.chunk.js.map": "/static/js/384.60d5bec3.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.df5073f4.css",
-    "static/js/main.854cac70.js"
+    "static/js/main.aabd4d8a.js"
   ]
 }

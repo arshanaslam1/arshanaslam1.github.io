@@ -34,7 +34,7 @@ Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the inte
 
 Builds AI products and streaming platforms for a US startup:
 
-- **Musey AI Coach**: tool-using LLM agent (LangGraph, OpenAI/Claude APIs) giving creators personalised guidance
+- **AI Coach**: standalone AI coaching product (separate from Musey) built on a tool-using LLM agent (LangGraph, OpenAI/Claude APIs)
 - **Musey AI Tour**: adaptive, AI-guided onboarding that adjusts to each user's behaviour and progress
 - **Musey MCP Server**: Model Context Protocol server exposing Musey data and actions as tools for AI assistants and agents
 - **Recommendation engines**: collaborative filtering for film suggestions and personalised Musey feeds
