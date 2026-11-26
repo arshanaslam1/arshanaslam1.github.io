@@ -1,10 +1,10 @@
 # Arshan Aslam — AI Engineer & Full-Stack Developer
 
-> Software engineer with 5+ years of experience building production-grade AI systems, cloud-native backends, and full-stack SaaS products. Based in Lahore, Pakistan. Available for freelance AI engineering projects.
+> AI engineer with 4+ years of experience building LLM agents, MCP servers, RAG and recommendation engines on production Python backends. Based in Lahore, Pakistan. Open to full-time remote roles and relocation to Germany/EU (EU Blue Card eligible).
 
 ## About
 
-Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the intersection of artificial intelligence and production software. He builds RAG pipelines, multi-agent systems, HIPAA-compliant backends, and scalable cloud-native applications. Currently working remotely with DigiPops (US).
+Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the intersection of artificial intelligence and production software. He builds RAG pipelines, multi-agent systems, HIPAA-compliant backends, and scalable cloud-native applications. Working full-time and remotely for DigiPops.TV (New York) since January 2023.
 
 - Email: hello@arshanaslam.me
 - Website: https://arshanaslam.me
@@ -29,24 +29,25 @@ Arshan Aslam is an AI Engineer and Full-Stack Developer specialising in the inte
 
 ## Work Experience
 
-### DigiPops — Software Engineer (Jan 2023 – Present)
-*United States · Remote*
+### DigiPops.TV — Full Stack Software Engineer (Jan 2023 – Present)
+*New York, USA · Remote, full-time*
 
-Built cloud-native applications and real-time systems including a full-featured OTT film festival and streaming platform. Architected scalable backend using Django REST Framework and PostgreSQL; integrated Redis and Celery for asynchronous video processing. Implemented SSR via Next.js. Achieved 90%+ test coverage.
+Builds AI products and streaming platforms for a US startup:
 
-Stack: Python, Django, Django REST Framework, React.js, Next.js, Redux, Redis, Celery, AWS, GCP, PostgreSQL
+- **Musey AI Coach**: tool-using LLM agent (LangGraph, OpenAI/Claude APIs) giving creators personalised guidance
+- **Musey AI Tour**: adaptive, AI-guided onboarding that adjusts to each user's behaviour and progress
+- **Musey MCP Server**: Model Context Protocol server exposing Musey data and actions as tools for AI assistants and agents
+- **Recommendation engines**: collaborative filtering for film suggestions and personalised Musey feeds
+- **OTT Film Festival Platform**: Django REST Framework + PostgreSQL backend, Celery/Redis pipelines (thousands of jobs/day), Next.js SSR, 90%+ test coverage, AWS/GCP with Docker and Terraform
 
-### Ignicube — Software Engineer (Jan 2022 – Aug 2023)
+Stack: Python, Django, DRF, FastAPI, LangChain, LangGraph, MCP, React.js, Next.js, Redis, Celery, PostgreSQL, AWS, GCP, Terraform
+
+### Ignicube — Software Engineer (Jun 2022 – Jan 2023)
 *Lahore, Pakistan*
 
-Built AI-powered applications and large-scale platforms:
-
-- **AI Agent Platform**: Orchestration layer using LangChain, RAG with vector databases for enterprise Q&A and decision support
-- **HIPAA & FERPA-Compliant Healthcare App**: Secure patient engagement system with audit logging, access control, Django microservices
-- **Muesy**: Real-time social media platform for creators using WebSockets and Redis
-- **Sapphire & Enterprise Ecommerce**: SEO-optimised real estate marketplace with intelligent search and map-based filtering
-
-Stack: Python, Django, DRF, React.js, Next.js, PostgreSQL, MongoDB, LangChain, RAG, Docker, AWS, GCP
+- **AI assistant platform**: semantic search and Q&A over business documents, summarisation and task routing
+- **HIPAA & FERPA healthcare app**: Django microservices with audit logging, access control, encrypted data flows
+- **Sapphire & enterprise e-commerce**: real-estate search and map filtering; caching and page-speed work
 
 ## Education
 
