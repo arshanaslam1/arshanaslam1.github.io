@@ -20,9 +20,9 @@ const jobs = [
     title: "AI Products & Streaming Platforms",
     projects: [
       {
-        name: "Musey — AI Coach (LLM agent)",
+        name: "AI Coach — standalone AI coaching product",
         description:
-          "Built an AI Coach for Musey, a social platform for creators. It is a tool-using LLM agent (LangGraph, OpenAI/Claude APIs) that gives each creator personalised guidance based on their profile, content and activity.",
+          "Shipped AI Coach, a standalone AI coaching product (separate from Musey). At its core is a tool-using LLM agent (LangGraph, OpenAI/Claude APIs) that gives each user personalised guidance based on their goals, progress and activity.",
         tags: ["LLM Agents", "LangGraph", "Tool Use", "OpenAI", "Claude", "Python"],
         dotColor: "green",
       },
