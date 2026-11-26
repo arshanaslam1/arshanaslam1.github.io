@@ -8,7 +8,7 @@ CI=false npm run build
 test -f build/index.html && ls build/static/js/main.*.js >/dev/null && grep -q 'static/js/main' build/index.html || { echo "Build incomplete — NOT deploying"; exit 1; }
 git add -A && git commit -qm "${1:-Update portfolio}" || true
 git push -q origin source
-REPO=../arshanaslam1.github.io
+REPO=.   # same GitHub repo (arshanaslam1.github.io); the `deploy` branch is served at arshanaslam.me
 WT=$(mktemp -d)/deploy
 git -C "$REPO" fetch -q origin deploy
 git -C "$REPO" worktree add -q -B deploy "$WT" origin/deploy
